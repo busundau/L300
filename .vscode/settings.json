@@ -1,0 +1,15 @@
+{
+    "files.associations": {
+        "PRJCMD.C": "cpp",
+        "PRJBARCODE.C": "cpp",
+        "incconfig.h": "c",
+        "ptspta_motor.h": "c",
+        "ptspta_adc.h": "c",
+        "ptspta_typedef.h": "c",
+        "string.h": "c",
+        "stdio.h": "c",
+        "stdbool.h": "c",
+        "ptspta_init.h": "c",
+        "ptspta_global.h": "c"
+    }
+}

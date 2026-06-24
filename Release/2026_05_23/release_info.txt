@@ -1,0 +1,10 @@
+---------------------------------
+Product Model : L300
+Firmware Version : V110
+Release Date : 2026-05-23
+Checksum : EC00
+MCU : Generic_M051_Series
+HEX File : 20260523_0924_L300_V110_STD_EC00_pid修正最佳模型.hex
+
+Change Log
+001 pid修正最佳模型

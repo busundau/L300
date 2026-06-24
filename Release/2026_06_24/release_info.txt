@@ -1,0 +1,10 @@
+---------------------------------
+Product Model : L300
+Firmware Version : V110
+Release Date : 2026-06-24
+Checksum : 4D73
+MCU : Generic_M051_Series
+HEX File : 20260624_1015_L300_V110_STD_4D73_導入log系統.hex
+
+Change Log
+001 導入log系統

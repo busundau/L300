@@ -1,0 +1,32 @@
+[09:23:53] [STAGE] Start build project
+[09:23:53] [BUILD] Start build
+[09:23:53] [BUILD] Build finished
+[09:23:53] [BUILD] Wait 10 seconds for HEX/MAP
+[09:24:03] [STAGE] Locate HEX/MAP files
+[09:24:03] [HEX] C:/Users/Jacob/Music/L300/20260521-代刚い/20260523_0921_L300_V110_STD__pidタ程ㄎ家_Jacob_Release\Output\20260209-L300S2_SA282 V110_M051_faed.hex
+[09:24:03] [MAP] C:/Users/Jacob/Music/L300/20260521-代刚い/20260523_0921_L300_V110_STD__pidタ程ㄎ家_Jacob_Release\Output\20260209-L300S2_SA282 V110_M051_faed.map
+[09:24:03] [STAGE] Read version header
+[09:24:03] [VERSION] L300 V110
+[09:24:03] [STAGE] Rename HEX and calculate checksum
+[09:24:03] [CHECKSUM] EC00
+[09:24:03] [RELEASE] 20260523_0924_L300_V110_STD_EC00_pidタ程ㄎ家.hex
+[09:24:03] [STAGE] Analyze HEX/MAP usage
+[09:24:03] [MAP] Flash Used = 16260
+[09:24:03] [MAP] SRAM Used  = 1752
+[09:24:03] [MCU] Parse memory from uvprojx
+[09:24:03] [MCU] MCU        = Generic_M051_Series
+[09:24:03] [MCU] Flash size = 65536
+[09:24:03] [MCU] SRAM size  = 4096
+[09:24:03] [MCU] MCU = Generic_M051_Series
+[09:24:03] [FLASH] Used 16260/65536 (24.81%) Free 49276
+[09:24:03] [SRAM] Used 1752/4096 (42.77%) Free 2344
+[09:24:03] [STAGE] Generate release template
+[09:24:03] [RELEASE] Generate simple release info
+[09:24:03] [RELEASE] Simple release info saved : C:/Users/Jacob/Music/L300/20260521-代刚い/20260523_0921_L300_V110_STD__pidタ程ㄎ家_Jacob_Release\Release\2026_05_23\release_info.txt
+[09:24:03] [STAGE] Open release note editor
+[09:24:03] [RELEASE] Open Editor
+[09:24:20] [RELEASE] Releasenote saved
+[09:24:20] [STAGE] Editor closed
+[09:24:20] [STAGE] Start firmware flashing
+[09:24:20] [FLASH] Start
+[09:24:22] [STAGE] Flash process finished

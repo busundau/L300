@@ -1,0 +1,34 @@
+[10:15:07] [STAGE] Start build project
+[10:15:07] [BUILD] Start build
+[10:15:13] [BUILD] Return code = 0
+[10:15:13] [BUILD] Build finished
+[10:15:13] [BUILD] Wait 10 seconds for HEX/MAP
+[10:15:23] [STAGE] Locate HEX/MAP files
+[10:15:23] [HEX] C:/Users/Jacob/Music/1_備份完2顆/L300/20260624_1014_L300_V110_STD_release_導入log系統_Jacob_Release\Output\20260209-L300S2_SA282 V110_M051_faed.hex
+[10:15:23] [MAP] C:/Users/Jacob/Music/1_備份完2顆/L300/20260624_1014_L300_V110_STD_release_導入log系統_Jacob_Release\Output\20260209-L300S2_SA282 V110_M051_faed.map
+[10:15:23] [VERSION] L300 V110
+[10:15:23] [CHECKSUM] 4D73
+[10:15:23] [RELEASE] 20260624_1015_L300_V110_STD_4D73_導入log系統.hex
+[10:15:23] [RELEASE] HEX copied to: C:/Users/Jacob/Music/1_備份完2顆/L300/20260624_1014_L300_V110_STD_release_導入log系統_Jacob_Release\Release\2026_06_24\20260624_1015_L300_V110_STD_4D73_導入log系統.hex
+[10:15:23] [PATH] project_folder    = C:/Users/Jacob/Music/1_備份完2顆/L300\20260624_1015_L300_V110_STD_4D73_導入log系統
+[10:15:23] [PATH] project_file      = C:/Users/Jacob/Music/1_備份完2顆/L300\20260624_1015_L300_V110_STD_4D73_導入log系統\Kilews_PTA-L300.uvprojx
+[10:15:23] [PATH] output_dir        = C:/Users/Jacob/Music/1_備份完2顆/L300\20260624_1015_L300_V110_STD_4D73_導入log系統\Output
+[10:15:23] [PATH] release_root      = C:/Users/Jacob/Music/1_備份完2顆/L300\20260624_1015_L300_V110_STD_4D73_導入log系統\Release
+[10:15:23] [PATH] release_dir       = C:/Users/Jacob/Music/1_備份完2顆/L300\20260624_1015_L300_V110_STD_4D73_導入log系統\Release\2026_06_24
+[10:15:23] [PATH] release_note_file = C:/Users/Jacob/Music/1_備份完2顆/L300\20260624_1015_L300_V110_STD_4D73_導入log系統\Release\releasenote.txt
+[10:15:23] [PATH] new_hex_path      = C:/Users/Jacob/Music/1_備份完2顆/L300\20260624_1015_L300_V110_STD_4D73_導入log系統\Release\2026_06_24\20260624_1015_L300_V110_STD_4D73_導入log系統.hex
+[10:15:23] [MAP] Flash Used = 15624
+[10:15:23] [MAP] SRAM Used  = 1472
+[10:15:23] [MCU] Parse memory from uvprojx
+[10:15:23] [MCU] MCU        = Generic_M051_Series
+[10:15:23] [MCU] Flash size = 65536
+[10:15:23] [MCU] SRAM size  = 4096
+[10:15:23] [MCU] MCU = Generic_M051_Series
+[10:15:23] [FLASH] Used 15624/65536 (23.84%) Free 49912
+[10:15:23] [SRAM] Used 1472/4096 (35.94%) Free 2624
+[10:15:23] [RELEASE] Generate simple release info
+[10:15:23] [RELEASE] Simple release info saved : C:/Users/Jacob/Music/1_備份完2顆/L300\20260624_1015_L300_V110_STD_4D73_導入log系統\Release\2026_06_24\release_info.txt
+[10:15:23] [RELEASE] Open Editor
+[10:15:36] [RELEASE] Releasenote saved
+[10:15:36] [FLASH] Start
+[10:15:37] [STAGE] Flash process finished
